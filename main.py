@@ -10,7 +10,7 @@ def main():
     ユーザーからの入力を受け取り、LangGraphを実行し、結果を表示します。
     """
     print("献立生成AIを開始します。終了するには 'exit' と入力してください。")
-    
+
     # 初期状態の作成
     # Pydanticモデルのデフォルト値を考慮して初期化
     current_state = MealPlanState(
