@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+
+# Environments
+.venv/
+env/
+venv/
+
+# Editor-specific files
+.vscode/
+.idea/
+
+# OS-specific files
+.DS_Store
+thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Gemini API Key (if stored locally, though it should be in environment variables)
+.env
