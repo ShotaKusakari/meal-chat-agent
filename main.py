@@ -25,7 +25,7 @@ def main():
         error_message=None,
         chat_history_summary=None
     )
-    
+
     # LangGraphの構築
     meal_chat_graph = MealChatGraph()
     app = meal_chat_graph.app
